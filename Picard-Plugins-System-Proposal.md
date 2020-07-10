@@ -1,5 +1,4 @@
-# Picard Plugins System Proposal
-### A proposal for the management of plugins for MusicBrainz Picard
+# A proposal for the management of plugins for MusicBrainz Picard
 
 ## Background
 
