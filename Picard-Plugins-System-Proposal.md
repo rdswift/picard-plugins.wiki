@@ -67,6 +67,26 @@ Notes:
 
 1. Primary support should be by the plugin author, but changes can be submitted by others.
 
+2. @Sophist-UK: I have suggested above that there might be up to 4 categories of Plugin (TBD - we could / should only have a subset of these):
+
+    A) Fully official (plugins now considered essential and downloaded/installed by default when Picard is installed, listed on Picard Plugins API, stored in Picard Plugins repo, supported by core team if necessary, PRs reviewed and merged by core team, veracity verified by Picard);
+
+    B) Curated (listed on Picard Plugins API, stored in Picard Plugins repo, supported by author / community, PRs reviewed and merged by core team, veracity verified by Picard);
+
+    C) Community (listed on Picard Plugins API, stored in external repo, supported by author / community, PRs reviewed and merged by author, explicit warnings and authorisation by the user with re-authorisation required if plugin has changed since it was last authorised by the user);
+
+    D) External / Manual (plugin installed by explicit URL or manually by the user in the Plugins directory, no curation, explicit warnings and authorisation by the user with re-authorisation required if plugin has changed since it was last authorised by the user).
+
+    Based on these classes, the table would look like this:
+
+|    | Official Plugin | Semi-Official Plugin| Community Plugin | External / Manual Plugin |
+| :-- | :--: | :--: | :--: | :--: |
+| Listed on Picard website / API | Yes | Yes | *Yes* | No |
+| Issues managed using MetaBrainz ticket tracker | Yes | No | No | No |
+| Maintained by Picard dev team | Yes | No | No | No |
+| Mandatory review / approval by Picard dev team | Yes | Yes | No | No |
+| Version Authorisation | Automatic | Automatic | User Authorised | User Authorised |
+| Hash verification | Web Site | Web Site| Last authorised | Last authorised |
 
 ## Plugin Format / Specification
 
@@ -83,7 +103,6 @@ To facilitate standard processing within Picard, each plugin is required to comp
 * The plugin code file or the \_\_init\_\_.py file must contain a manifest in the form of python constant definitions as described in the Plugin Manifest section below.
 
 * Any other items?
-
 
 ## Plugin Manifest
 
